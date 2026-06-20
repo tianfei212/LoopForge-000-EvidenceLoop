@@ -1,0 +1,44 @@
+# Git and local metadata
+.DS_Store
+**/.DS_Store
+**/.git/
+
+# Python caches
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+**/.mypy_cache/
+.ruff_cache/
+**/.ruff_cache/
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# Node dependencies and build outputs
+node_modules/
+**/node_modules/
+dist/
+build/
+**/dist/
+**/build/
+
+# Runtime outputs and local logs
+*.log
+*.tmp
+*.cache
+hermes-arxiv-agent/feishu_output.json
+hermes-arxiv-agent/excel_data.json
+hermes-arxiv-agent/merged_llm_results.json
+hermes-arxiv-agent/llm_results.json
+hermes-arxiv-agent/viewer/papers_data.json
+
+# Large binary examples/assets excluded from source release
+*.pdf
+*.gif
+
+# Generated web artifacts
+paper-search-pro/docs/index.html
+paper-search-pro/assets/webartifacts_app/
