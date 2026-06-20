@@ -1,5 +1,7 @@
 # EvidenceLoop
 
+[中文说明](README.zh.md)
+
 EvidenceLoop is an evidence-driven research loop for technical investigation, validation, and decision guidance.
 
 It is packaged as a global Codex/agent skill. The loop is designed for research tasks that need a complete path from problem framing to evidence collection, reasoning, validation, and actionable guidance.
